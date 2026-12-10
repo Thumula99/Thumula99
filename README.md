@@ -1,6 +1,6 @@
 <!-- ANIMATED WAVING HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=230&section=header&text=Thumula%20Bhashana&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=AI%20%26%20Machine%20Learning%20Enthusiast&descSize=20&descAlignY=60" alt="header" width="100%"/>
+  <img src="assets/header.svg" alt="header" width="100%"/>
 </p>
 
 <!-- TYPING ANIMATION -->
@@ -149,5 +149,5 @@ PROJECT SCREENSHOTS / DEMO GIFs (optional)
 
 <!-- ANIMATED FOOTER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=120&section=footer" alt="footer" width="100%"/>
+  <img src="assets/footer.svg" alt="footer" width="100%"/>
 </p>
