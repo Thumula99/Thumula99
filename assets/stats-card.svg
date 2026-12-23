@@ -10,7 +10,7 @@
   <text x="25" y="35" class="t">GitHub Stats</text>
   <g class="fade" style="animation-delay:0.0s"><text x="25" y="70" class="l">Public Repositories</text><text x="300" y="70" class="v" text-anchor="end">30</text></g>
   <g class="fade" style="animation-delay:0.15s"><text x="25" y="98" class="l">Total Stars Earned</text><text x="300" y="98" class="v" text-anchor="end">10</text></g>
-  <g class="fade" style="animation-delay:0.3s"><text x="25" y="126" class="l">Pull Requests</text><text x="300" y="126" class="v" text-anchor="end">35</text></g>
+  <g class="fade" style="animation-delay:0.3s"><text x="25" y="126" class="l">Pull Requests</text><text x="300" y="126" class="v" text-anchor="end">36</text></g>
   <g class="fade" style="animation-delay:0.44999999999999996s"><text x="25" y="154" class="l">Followers</text><text x="300" y="154" class="v" text-anchor="end">4</text></g>
 
 </svg>
